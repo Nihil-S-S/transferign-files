@@ -1,0 +1,108 @@
+Apr 21 14:46:58 imx91frdm rauc[225]: Using central status file /data/rauc.status
+Apr 21 14:46:58 imx91frdm rauc[225]: Using system config file /etc/rauc/system.conf
+Apr 21 14:46:58 imx91frdm rauc[225]: Failed to load system status: No such file or directory
+Apr 21 14:46:58 imx91frdm rauc[225]: Booted into boot.0 (A)
+Apr 21 14:46:59 imx91frdm rauc[225]: Marked slot boot.0 as good
+Apr 21 14:46:59 imx91frdm rauc[225]: rauc mark: marked slot(s) boot.0 as good
+Apr 21 14:56:54 imx91frdm rauc[225]: input bundle: http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb
+Apr 21 14:56:54 imx91frdm rauc[225]: Active slot bootname: 'A'
+Apr 21 14:56:54 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: started
+Apr 21 14:56:54 imx91frdm rauc[225]: Installation 0600f91f started
+Apr 21 14:56:54 imx91frdm rauc[225]: Remote URI detected, streaming bundle...
+Apr 21 14:56:54 imx91frdm rauc[225]: starting the nbd server
+Apr 21 14:56:54 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: Checking and mounting bundle...
+Apr 21 14:56:54 imx91frdm rauc[225]: sending config request to nbd server: {'url': <'http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb'>, 'info-headers': <@as []>}
+Apr 21 14:56:54 imx91frdm rauc-nbd[417]: nbd server running as UID 65534, GID 65534
+Apr 21 14:56:54 imx91frdm rauc-nbd[417]: nbd server received configuration: {'url': <'http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb'>, 'info-headers': <@as []>}
+Apr 21 14:56:54 imx91frdm rauc-nbd[417]: nbd server configuring for URL: http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb
+Apr 21 14:56:54 imx91frdm rauc-nbd[417]: nbd server received HTTP server date 1776763614
+Apr 21 14:56:54 imx91frdm rauc-nbd[417]: nbd server received total size 49617500
+Apr 21 14:56:54 imx91frdm rauc-nbd[417]: nbd server received HTTP file date 1776763555
+Apr 21 14:56:54 imx91frdm rauc-nbd[417]: using HTTP/1 for streaming, expect slow installation; enable HTTP/2 if possible
+Apr 21 14:56:54 imx91frdm rauc[225]: received HTTP server info: total size 49.6 MB (49617500 bytes)
+Apr 21 14:56:54 imx91frdm rauc[225]: received HTTP server info: current time 2026-04-21 09:26:54 (1776763614)
+Apr 21 14:56:54 imx91frdm rauc[225]: received HTTP server info: modified time 2026-04-21 09:25:55 (1776763555)
+Apr 21 14:56:54 imx91frdm rauc[225]: the nbd server was started
+Apr 21 14:56:54 imx91frdm rauc[225]: Reading bundle: http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb
+Apr 21 14:56:54 imx91frdm rauc[225]: Verifying bundle signature...
+Apr 21 14:56:54 imx91frdm rauc[225]: Verified inline signature by 'CN = MyProduct-Signing'
+Apr 21 14:56:54 imx91frdm rauc[225]: Mounting bundle 'http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb' to '/run/rauc/mnt/bundle'
+Apr 21 14:56:54 imx91frdm rauc[225]: configuring nbd device
+Apr 21 14:56:54 imx91frdm rauc[225]: setup done for (null)
+Apr 21 14:56:54 imx91frdm rauc[225]: Configured dm-verity device '/dev/dm-0'
+Apr 21 14:56:54 imx91frdm rauc[225]: Checking image type for slot type: ext4
+Apr 21 14:56:54 imx91frdm rauc[225]: Found handler for image type 'ext4' and slot type 'ext4'
+Apr 21 14:56:54 imx91frdm rauc[225]: Checking image type for slot type: vfat
+Apr 21 14:56:54 imx91frdm rauc[225]: Found handler for image type 'vfat' and slot type 'vfat'
+Apr 21 14:56:54 imx91frdm rauc[225]: Marking target slot boot.1 as non-bootable (bad)...
+Apr 21 14:56:54 imx91frdm rauc[225]: Marked slot boot.1 as bad
+Apr 21 14:56:54 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: Updating slots...
+Apr 21 14:56:54 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: Checking slot rootfs.1
+Apr 21 14:56:54 imx91frdm rauc[225]: Updating slot rootfs.1
+Apr 21 14:56:54 imx91frdm rauc[225]: Updating /dev/mmcblk0p4 with /run/rauc/mnt/bundle/jio-imx-image-imx91frdm.rootfs.ext4
+Apr 21 14:56:54 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: Updating slot rootfs.1
+Apr 21 14:56:54 imx91frdm rauc[225]: Building new hash index for target_slot with 51200 chunks
+Apr 21 14:56:56 imx91frdm rauc[225]: Building new hash index for active_slot with 51200 chunks
+Apr 21 14:57:05 imx91frdm rauc[225]: access stats for zero chunk: count=9980 sum=9980.000 min=1.000 max=1.000 avg=1.000 recent-avg=1.000
+Apr 21 14:57:05 imx91frdm rauc[225]: access stats for target_slot_written (reusing source_image): count=21764 sum=161.000 min=0.000 max=1.000 avg=0.007 recent-avg=0.000
+Apr 21 14:57:05 imx91frdm rauc[225]: access stats for target_slot: count=21603 sum=20798.000 min=0.000 max=1.000 avg=0.963 recent-avg=0.688
+Apr 21 14:57:05 imx91frdm rauc[225]: access stats for active_slot: count=805 sum=0.000 min=0.000 max=0.000 avg=0.000 recent-avg=0.000
+Apr 21 14:57:05 imx91frdm rauc[225]: access stats for source_image: count=805 sum=805.000 min=1.000 max=1.000 avg=1.000 recent-avg=1.000
+Apr 21 14:57:05 imx91frdm rauc[225]: Updating slot rootfs.1 status
+Apr 21 14:57:05 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: Updating slot rootfs.1 done
+Apr 21 14:57:05 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: Checking slot boot.1
+Apr 21 14:57:05 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: Updating slot boot.1
+Apr 21 14:57:05 imx91frdm rauc[225]: Updating slot boot.1
+Apr 21 14:57:05 imx91frdm rauc[225]: Updating /dev/mmcblk0p2 with /run/rauc/mnt/bundle/boot-vfat-imx91frdm.rootfs.vfat
+Apr 21 14:57:05 imx91frdm rauc[225]: Building new hash index for target_slot with 11520 chunks
+Apr 21 14:57:05 imx91frdm rauc[225]: Building new hash index for active_slot with 11520 chunks
+Apr 21 14:57:20 imx91frdm rauc[225]: access stats for zero chunk: count=1815 sum=1815.000 min=1.000 max=1.000 avg=1.000 recent-avg=1.000
+Apr 21 14:57:20 imx91frdm rauc[225]: access stats for target_slot_written (reusing source_image): count=8425 sum=23.000 min=0.000 max=1.000 avg=0.003 recent-avg=0.000
+Apr 21 14:57:20 imx91frdm rauc[225]: access stats for target_slot: count=8402 sum=1955.000 min=0.000 max=1.000 avg=0.233 recent-avg=0.406
+Apr 21 14:57:20 imx91frdm rauc[225]: access stats for active_slot: count=6447 sum=0.000 min=0.000 max=0.000 avg=0.000 recent-avg=0.000
+Apr 21 14:57:20 imx91frdm rauc[225]: access stats for source_image: count=6447 sum=6447.000 min=1.000 max=1.000 avg=1.000 recent-avg=1.000
+Apr 21 14:57:20 imx91frdm rauc[225]: Updating slot boot.1 status
+Apr 21 14:57:20 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: Updating slot boot.1 done
+Apr 21 14:57:20 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: All slots updated
+Apr 21 14:57:20 imx91frdm rauc[225]: Marking target slot boot.1 as bootable (active/primary)...
+Apr 21 14:57:20 imx91frdm rauc[225]: Marked slot boot.1 as active
+Apr 21 14:57:20 imx91frdm rauc[225]: Removing nbd device /dev/nbd0
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: nbd server received disconnect request
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: nbd dl_size: count=454 sum=22141536.000 min=4.000 max=131072.000 avg=48769.903 recent-avg=46464.000
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: nbd dl_speed: count=454 sum=553475904.000 min=175.000 max=2320533.000 avg=1219109.921 recent-avg=1223886.922
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: nbd namelookup: count=454 sum=0.142 min=0.000 max=0.004 avg=0.000 recent-avg=0.000
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: nbd connect: count=454 sum=3.574 min=0.002 max=0.162 avg=0.008 recent-avg=0.009
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: nbd starttransfer: count=454 sum=7.424 min=0.006 max=0.169 avg=0.016 recent-avg=0.017
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: nbd total: count=454 sum=18.217 min=0.008 max=0.197 avg=0.040 recent-avg=0.041
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: downloaded 44.6% of the full bundle
+Apr 21 14:57:20 imx91frdm rauc-nbd[417]: nbd server exiting
+Apr 21 14:57:20 imx91frdm rauc[225]: stopping the nbd server
+Apr 21 14:57:20 imx91frdm rauc[225]: the nbd server was stopped
+Apr 21 14:57:20 imx91frdm rauc[225]: Installation 0600f91f succeeded
+Apr 21 14:57:20 imx91frdm rauc[225]: installing http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb: finished
+Apr 21 14:57:20 imx91frdm rauc[225]: installing `http://192.168.8.197:8080/rauc-bundle-imx91frdm-20260421092532.raucb` succeeded
+
+============================================================
+SUMMARY - Kernel Config Change Update (Apr 21, 2026)
+============================================================
+Bundle       : rauc-bundle-imx91frdm-20260421092532.raucb
+Bundle size  : 49.6 MB (49617500 bytes)
+Downloaded   : 22.14 MB (44.6% of full bundle)
+Requests     : 454
+Avg speed    : 1.2 MB/s
+
+Rootfs (ext4 - /dev/mmcblk0p4):
+  - Chunks total  : 51200
+  - From bundle   : 805  (mostly reused from active slot)
+  - Conclusion    : rootfs nearly unchanged, minimal download
+
+Boot (vfat - /dev/mmcblk0p2):
+  - Chunks total  : 11520
+  - From bundle   : 6447 (~56% downloaded)
+  - Conclusion    : boot partition heavily updated (kernel lives here)
+
+Change Applied : Kernel config change via menuconfig
+Result         : Boot partition dominated the download as expected.
+                 Rootfs was untouched by the kernel config change.
+Installation   : SUCCEEDED (ID: 0600f91f)
+============================================================
